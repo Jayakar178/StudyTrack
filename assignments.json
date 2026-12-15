@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Calculus Homework",
+        "course": "MATH 112",
+        "dueDate": "2026-12-15",
+        "priority": "High",
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Research Essay",
+        "course": "ENG 150",
+        "dueDate": "2026-12-16",
+        "priority": "High",
+        "completed": false
+    },
+    {
+        "id": 3,
+        "title": "Physics Lab Report",
+        "course": "PHYS 121",
+        "dueDate": "2026-12-10",
+        "priority": "Medium",
+        "completed": true
+    },
+    {
+        "id": 4,
+        "title": "History Presentation",
+        "course": "HIST 101",
+        "dueDate": "2026-12-14",
+        "priority": "Medium",
+        "completed": false
+    },
+    {
+        "id": 5,
+        "title": "Chapter 5 Reading",
+        "course": "PSYCH 111",
+        "dueDate": "2026-12-11",
+        "priority": "Low",
+        "completed": true
+    },
+    {
+        "id": 6,
+        "title": "Chemistry Quiz",
+        "course": "CHEM 105",
+        "dueDate": "2026-12-18",
+        "priority": "High",
+        "completed": false
+    }
+]
